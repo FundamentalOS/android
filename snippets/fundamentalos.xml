@@ -14,7 +14,7 @@
   <remote name="fundaagent" fetch="git@github.com:FundaAgent/" revision="17" />
   <remote name="fundamentalapps" fetch="https://github.com/FundamentalApps/" revision="main" />
 
-  <!-- Build system: AOSP android-17.0.0_r1 + LineageOS 24 build support + FundamentalOS hooks
+  <!-- Build system: AOSP android-17.0.0_r2 + LineageOS 24 build support + FundamentalOS hooks
        (mimalloc bridge, Tensor G4 cpu variants, Play Integrity sysprop overrides) -->
   <project path="build/make" name="android_build" remote="fundamentalos" groups="pdk,sysui-studio" >
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
@@ -29,7 +29,7 @@
     <linkfile src="bootstrap.bash" dest="bootstrap.bash" />
   </project>
 
-  <!-- Framework and app forks: frameworks/base + Settings on AOSP android-17.0.0_r1,
+  <!-- Framework and app forks: frameworks/base + Settings on AOSP android-17.0.0_r2,
        telephony / Launcher3 (Trebuchet) / ThemePicker on LineageOS lineage-24.0, each
        plus the FundamentalOS commits -->
   <project path="frameworks/base" name="android_frameworks_base" remote="fundamentalos" groups="pdk-cw-fs,pdk-fs,sysui-studio" />
@@ -46,11 +46,11 @@
   <!-- keystore2: ROM-native Play Integrity attestation forge (Settings-managed) -->
   <project path="system/security" name="android_system_security" remote="fundamentalos" groups="pdk" />
 
-  <!-- Rust crates: AOSP android-17.0.0_r1 + visibility for the keystore2 forge -->
+  <!-- Rust crates: AOSP android-17.0.0_r2 + visibility for the keystore2 forge -->
   <project path="external/rust/crates/openssl" name="android_external_rust_crates_openssl" remote="fundamentalos" groups="pdk" />
   <project path="external/rust/android-crates-io" name="android_external_rust_android-crates-io" remote="fundamentalos" groups="pdk" />
 
-  <!-- Native platform forks: AOSP android-17.0.0_r1 + FundamentalOS commits
+  <!-- Native platform forks: AOSP android-17.0.0_r2 + FundamentalOS commits
        (mimalloc allocator, simdutf UTF transcoding, Tensor G4 cpu variants,
        SurfaceFlinger/audio/camera micro-optimizations, zlib-ng libz, CJK fonts) -->
   <project path="bionic" name="android_bionic" remote="fundamentalos" groups="pdk" />
