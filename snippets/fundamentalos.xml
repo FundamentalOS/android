@@ -95,6 +95,7 @@
   <project path="vendor/fundamental/common" name="android_vendor_fundamental_common" remote="fundamentalos" />
   <project path="vendor/fundamental/fonts" name="android_vendor_fundamental_fonts" remote="fundamentalos" />
   <project path="vendor/fundamental/libraries" name="android_vendor_fundamental_libraries" remote="fundamentalos" />
+  <project path="vendor/fundamental/ui" name="android_vendor_fundamental_ui" remote="fundamentalos" />
   <project path="vendor/fundamental/bench" name="android_vendor_fundamental_bench" remote="fundamentalos" />
   <project path="vendor/gapps" name="android_vendor_gapps" remote="fundamentalos" />
   <project path="vendor/gapps/chrome" name="android_vendor_gapps_chrome" remote="fundamentalos" />
@@ -110,12 +111,13 @@
   <project path="packages/apps/Contacts" name="android_packages_apps_Contacts" remote="fundamentalos" />
   <project path="packages/apps/Recorder" name="android_packages_apps_Recorder" remote="fundamentalos" />
   <project path="packages/apps/Camelot" name="android_packages_apps_Camelot" remote="fundamentalos" />
-  <project path="packages/apps/Backgrounds" name="android_packages_apps_Backgrounds" remote="fundamentalos" />
 
   <!-- FundamentalOS apps -->
+  <project path="packages/apps/FundamentalThemePicker" name="android_packages_apps_FundamentalThemePicker" remote="fundamentalos" />
   <project path="packages/apps/FundamentalSetupWizard" name="android_packages_apps_FundamentalSetupWizard" remote="fundamentalos" />
   <project path="packages/apps/SystemUIFundamental" name="android_packages_apps_SystemUIFundamental" remote="fundamentalos" />
   <project path="packages/apps/SystemUIClocks" name="android_packages_apps_SystemUIClocks" remote="fundamentalos" />
   <project path="packages/apps/ColumbusService" name="android_packages_apps_ColumbusService" remote="fundamentalos" />
   <project path="packages/apps/ExactCalculator" name="android_packages_apps_ExactCalculator" remote="fundamentalos" />
+  <project path="packages/wallpapers/FundamentalWallpapers" name="android_packages_wallpapers_FundamentalWallpapers" remote="fundamentalos" />
 </manifest>
