@@ -14,6 +14,7 @@
   <remove-project name="platform/frameworks/av" />
   <remove-project name="platform/frameworks/native" />
   <remove-project name="platform/art" />
+  <remove-project name="platform/external/icu" />
   <remove-project name="platform/external/zlib" />
   <remove-project name="platform/system/memory/libmeminfo" />
   <remove-project name="platform/frameworks/base" />
