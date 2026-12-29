@@ -114,6 +114,7 @@
 
   <!-- FundamentalOS apps -->
   <project path="packages/apps/FundamentalThemePicker" name="android_packages_apps_FundamentalThemePicker" remote="fundamentalos" />
+  <project path="packages/apps/FundamentalClocks" name="android_packages_apps_FundamentalClocks" remote="fundamentalos" />
   <project path="packages/apps/FundamentalSetupWizard" name="android_packages_apps_FundamentalSetupWizard" remote="fundamentalos" />
   <project path="packages/apps/SystemUIFundamental" name="android_packages_apps_SystemUIFundamental" remote="fundamentalos" />
   <project path="packages/apps/SystemUIClocks" name="android_packages_apps_SystemUIClocks" remote="fundamentalos" />
