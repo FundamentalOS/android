@@ -22,6 +22,7 @@
   <remove-project name="platform/packages/apps/Settings" />
   <remove-project name="platform/packages/apps/Launcher3" />
   <remove-project name="platform/packages/apps/ThemePicker" />
+  <remove-project name="platform/packages/modules/adb" />
   <!-- Etar (our fork) replaces the AOSP Calendar; both define CalendarTests -->
   <remove-project name="platform/packages/apps/Calendar" />
   <!-- Dialer/Messaging/DeskClock/Contacts: LineageOS 24 versions tracked in our org -->

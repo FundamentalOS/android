@@ -37,6 +37,7 @@
   <project path="packages/apps/Settings" name="android_packages_apps_Settings" remote="fundamentalos" groups="pdk-fs,pdk-cw-tvc,sysui-studio" />
   <project path="packages/apps/Launcher3" name="android_packages_apps_Launcher3" remote="fundamentalos" groups="pdk-fs,sysui-studio,pdk-cw-tvc" />
   <project path="packages/apps/ThemePicker" name="android_packages_apps_ThemePicker" remote="fundamentalos" groups="pdk-fs,sysui-studio" />
+  <project path="packages/modules/adb" name="android_packages_modules_adb" remote="fundamentalos" groups="pdk" />
 
   <!-- ASI Alt: ROM-native SmartspaceService + on-device intelligence (org.fundamentalos.intelligence) -->
   <project path="packages/apps/FundamentalIntelligence" name="android_packages_apps_FundamentalIntelligence" remote="fundamentalos" />
