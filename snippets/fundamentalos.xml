@@ -95,6 +95,7 @@
   <project path="vendor/fundamental/common" name="android_vendor_fundamental_common" remote="fundamentalos" />
   <project path="vendor/fundamental/fonts" name="android_vendor_fundamental_fonts" remote="fundamentalos" />
   <project path="vendor/fundamental/libraries" name="android_vendor_fundamental_libraries" remote="fundamentalos" />
+  <project path="vendor/fundamental/sdk" name="fundamental-sdk" remote="fundamentalos" revision="main" />
   <project path="vendor/fundamental/ui" name="android_vendor_fundamental_ui" remote="fundamentalos" />
   <project path="vendor/fundamental/bench" name="android_vendor_fundamental_bench" remote="fundamentalos" />
   <project path="vendor/gapps" name="android_vendor_gapps" remote="fundamentalos" />
